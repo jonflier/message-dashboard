@@ -2249,20 +2249,23 @@ https://www.knowing-jesus.com/places/Ono
 ---
 
 United in the Mission
-@ Sunday Morning Youth Class 11/15/26~ X Minutes
+@ Sunday Morning Youth Class 11/15/26~ 8 Minutes
 
 | Purpose | Method |
 | Edification | Topical |
 | Sticky Statement |
 | The UPCI merger is a great example of how we as Christians should live our lives. It exemplifies the verses found in Ephesians 4 and its teaching that we should maintain the unity of the spirit, even before maintaining the unity of the faith. |
 
-Getting into the lesson this morning, I’ll admit that this is a little different than what you’ve heard me teach or preach before. I have found myself growing very fond of this style of teaching I have used in recent lessons. I like going out and finding resources that I can pair alongside Scripture to cover different topics.
-I did this for the two-part series titled, “Who Is God?” where I used David K. Bernard’s book, The Oneness of God, Vol. 1. I also did this with my latest series titled, “Who Are the Blessed?” where I referenced LJ Harry’s book, Blessed Are: A Practical Look At The Beatitudes. Today, I have a number of references I will get into later. But first, my lesson this morning is titled, “United in Mission.”
+Welcome/Ice Breaker (two truths and a lie)Game (Name Them)
+Teaching
+
+Getting into the lesson this morning, I’ll admit that this is a little different than what you’ve heard me teach or preach before. I have found myself growing very fond of the style of teaching. I like going out and finding resources that I can pair alongside Scripture to cover different topics.
+Some of you might remember when I did this for the two-part series titled, “Who Is God?” where I used David K. Bernard’s book, The Oneness of God, Vol. 1. I also did this with my latest series titled, “Who Are the Blessed?” where I referenced LJ Harry’s book, Blessed Are: A Practical Look At The Beatitudes. Today, I have a number of references I will get into later. But first, my lesson this morning is titled, “United in Mission.”
 Before we get too far, let’s pray…
 For those who don’t know, our church operates as part of the United Pentecostal Church International (UPCI), an organization that connects churches around the world and provides shared resources, fellowship, and structure. When we come together for major events like Illinois Youth Convention (IYC), North American Youth Congress (NAYC), or regional camp meetings, those incredible gatherings are planned, organized, and put on through UPCI Youth Ministries. If you’ve ever heard of P7 (which helps students start Bible clubs in middle and high schools) or Campus Ministry International (CMI, which reaches college and university campuses), the frameworks and resources for those initiatives are also provided by the UPCI.
 A little bit of history about the UPCI, it came about from a merger between two other apostolic organizations. These organizations were the Pentecostal Assemblies of Jesus Christ (PAJC) and the Pentecostal Church, Incorporated (PCI). Interestingly enough, the PAJC was roughly twice as big as the PCI.
 The initial step toward a merger came during the conference of the PAJC in 1944 when a resolution was presented to approach the PCI about merging both organizations.
-From 521 churches in 1945, the UPCI has grown to more than 49,000 churches (including preaching points), 51,000 credentialed ministers, and more than six million church attendees worldwide.
+From 521 churches in 1945, the UPCI has grown to more than 49,000 churches, 51,000 credentialed ministers, and more than six million church attendees worldwide.
 I came across some fascinating statistics while I was studying for this lesson. In the UPCI General Superintendent, David K. Bernard– in his book, A History of Christian Doctrine: The Twentieth Century A.D. 1900-2000, Vol. 3, he makes note of the highest concentrated places of people who are UPCI:
 
 | Country, State, Province | UPCI Constituency |
@@ -2274,9 +2277,9 @@ As great as the merger has been, and with all the success that we see today, non
 The two organizations, the PAJC and PCI, were quite similar, which would explain why there had been discussion about a merger between the two organizations as far back as 1936 despite it not occurring for almost a decade. However, there was one significant discrepancy between them. The PCI had a documented policy that referenced the “new birth” as explained in John 3. For reference, in John 3, Jesus tells the Pharisee Nicodemus,
 [Jhn 3:3, 5 KJV] – 3 Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God. ... 5 Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and [of] the Spirit, he cannot enter into the kingdom of God.
 Some of those within the PCI debated that one was born again at repentance and as a result of truth being revealed to them, they must later be baptized by water and Spirit. Conversely, the majority of the PAJC believed that the new birth began after all three– repentance, baptism by water, and baptism by Spirit. The problem at hand was a theoretical difference between the two organizations, both believed in Acts 2:38, that everyone should repent, be baptized by water in Jesus’ name, and receive His Spirit. So in practice, both organizations aligned, but it was the little stuff that got in the way.
-This makes me think about Jonah chapter 4. After the city of Nineveh repents of their sinful doing, Jonah is angry that God spared them. Verses seis and siete read,
+This makes me think about Jonah chapter 4. After the city of Nineveh repents of their sinful doing, Jonah is angry that God spared them. Verses seis y siete read,
 [Jon 4:6-7 KJV] – 6 And the LORD God prepared a gourd, and made [it] to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd. 7 But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.
-	A message I have preached before is that this tiny worm got in the way and destroyed something that was so much greater than itself. If we’re not careful, we’ll let the small things get in the way. In this instance, God prepared the worm to teach Jonah a lesson about mercy, but what if the small things aren’t coming from God, should we really let them dictate our entire attitude and understanding about who God is and what He is calling us to do?
+	A message I have heard preached before is that this tiny worm got in the way and destroyed something that was so much greater than itself. If we’re not careful, we’ll let the small things get in the way. In this instance, God prepared the worm to teach Jonah a lesson about mercy, but what if the small things aren’t coming from God, should we really let them dictate our entire attitude and understanding about who God is and what He is calling us to do?
 Within the fundamental doctrine of the UPCI’s Articles of Faith, it reads, “We shall endeavor to keep the unity of the Spirit until we all come into the unity of the faith, at the same time admonishing all brethren that they shall not contend for their different views to the disunity of the body.”
 This is a teaching that comes from Paul in Ephesians 4,
 [Eph 4:1-3, 11-13 KJV] – 1 I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called, 2 With all lowliness and meekness, with longsuffering, forbearing one another in love; 3 Endeavouring to keep the unity of the Spirit in the bond of peace. ... 11 And he {he being Jesus Christ} gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; 12 For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: 13 Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:
@@ -2306,7 +2309,7 @@ https://www.youtube.com/watch?v=LSNAqy5UAVM.
 
 Be Mary
 @ CMI (11/17/26)
-~ X Minutes
+~ 4 Minutes
 
 | Purpose | Method |
 | Equipping | Edification |
@@ -2314,27 +2317,31 @@ Be Mary
 | It can be easy in life to have an attitude like Martha– to find fulfillment in service– but it is Mary who chose the good portion– to position herself at the feet of Jesus, prizing Him above all else. |
 
 Before we get started, I want us all to go around and say something that we’re thankful for seeing as this is our last CMI before Thanksgiving.
-…
+*…*
 Now, before we get into the lesson, let’s go before the LORD in prayer…
 I would like to read from Luke 10:38-42, while you are turning there this evening, I want to talk to you all about something that I struggle with. I want to talk about an attitude I struggle to uphold. Throughout this lesson, I don’t want it to come off as if I am instructing all of you on how to better carry this attitude when, in reality, I am speaking to myself as well– instructing all of us on how we can better serve God by carrying this attitude.
 I’ll go ahead and read these verses, starting with Luke 10:38,
 [Luk 10:38-42 ESV] – 38 Now as they went on their way, Jesus entered a village. And a woman named Martha welcomed him into her house. 39 And she had a sister called Mary, who sat at the Lord's feet and listened to his teaching. 40 But Martha was distracted with much serving. And she went up to him and said, "Lord, do you not care that my sister has left me to serve alone? Tell her then to help me." 41 But the Lord answered her, "Martha, Martha, you are anxious and troubled about many things, 42 but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her."
 As we approach the upcoming holidays, I want to speak about being Mary– for clarity, that’s not M-E-R-R-Y, but instead M-A-R-Y. You see Mary and Martha were about as different as a type A and B person. If you’re unfamiliar,
 
+
+
 | Characteristic | Type A Personality |
 | Pace & Urgency | Highly competitive, driven, impatient, and rushed. |
 | Stress Response | High stress reactivity; easily frustrated by delays or obstacles. |
 | Approach to Work | Multitasking-oriented, work-obsessed, highly focused on achievement and status. |
 | Social Style | Direct, assertive, sometimes aggressive or easily provoked in conflicts. |
-Personally, in my work and school life I feel like I am type A– I have my to-do list and I just want to get it all done as soon as possible. In my personal life however, I’m quite type B. If you see a silver Nissan Versa going 50 in a 55, feel free to wave as you pass me by.
+Personally, I’m probably type A– though I was going back and forth on if I could be type B about certain things in life. For example, if you’ve ever seen a silver Nissan Versa going 50 in a 55 speed zone and had to pass, you can feel free to wave at me next time.
 In middle school I earned the name Grandpa Jon after being late to math classes every single day of the year. My thought process: I’ll get there when I get there. The tortoise did beat the hare afterall– at least that’s what everyone has been telling me.
 In my spiritual life, I find myself leaning into my type A nature more than not. I’ll be praying and find myself thinking about something else that needs done– a school assignment, an upcoming lesson for youth class, a list of “quests” I have made for myself when I have the time. Basically, when I should be talking with God– kneeling at the feet of Jesus like Mary was, I am instead finding myself acting like a Martha.
 Notice in the passage we read, Martha asks Jesus, “Lord, do you not care that my sister has left me to serve alone? Tell her then to help me” (Luke 10:40). Martha’s frustrated, she’s wishing she could get some help while her sister seemingly is just sitting there doing nothing. We can all get like this, especially around the holidays. There’s so much to do, we may have to prepare the food or clean up around the house. If you’re one of those people who go on trips around the holidays or are commuting home during the break in the school year, you have to pack your whole life into your car right after taking a handful of final exams.
-This season can be a lot, but notice what Jesus says in response to Martha’s question, He says, “Martha, Martha, you are anxious and troubled about many things, but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her” (Luke 10:41-42).
+Side note– currently this week feels like a precursor to the finals week. Every teacher is trying to get an exam in before we go on break so that when we come back we can study and take our final exams. If final exams week is Major League Baseball, this week could be considered Minor League– we should really be calling this week the MLB…
+The point is, this season can be a lot, but notice what Jesus says in response to Martha’s question, He says, “Martha, Martha, you are anxious and troubled about many things, but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her” (Luke 10:41-42).
 I’ll leave you with this, while it can be easy in life to have an attitude like Martha– to find fulfillment in service– it is Mary who chose the good portion– to position herself at the feet of Jesus, prizing Him above all else.
 Let us end in prayer…
 Does anybody have anything they would like to add?
-Well, Mary Christmas everybody, and a happy Thanksgiving to you all as well.
+*...*
+Well, in that case, have a Mary Christmas everybody– oh, and a happy Thanksgiving to you all also.
 
 
 ---

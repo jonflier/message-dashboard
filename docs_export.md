@@ -2346,20 +2346,180 @@ Well, in that case, have a Mary Christmas everybody– oh, and a happy Thanksgiv
 
 ---
 
-## 12.16.26
+## The Workings of Faith
+**Source:** Google Doc | **Date:** 12/06/26
+
+---
+
+The Workings of Faith
+@ Sunday Morning Youth Class (12/6/26)~ 18 Minutes
+
+| Purpose | Method |
+| Edification | Expository |
+| Sticky Statement |
+| The arguments “faith without works is dead” and “we are not saved by our works” are not contradictory but rather teach a broader subject about the difference between the works of man and the work of God. |
+
+Introduction
+As always, I give thanks to each and every one of you for being here this morning. It takes a lot of maturity to dedicate part of your weekend to the house of God, and I give honor to that. I am thankful for Brody and Alexis and their dedication to youth ministry and their dedication to each and every one of you. I want you all to know that your youth leaders– they love you. I love you. I know we had our fun with the game, and I’m not trying to suck that energy out of the room, but I want to make sure that from the getgo you all know this: if you ever need anything, we’re here for you.
+Transitioning into my message this morning, you can all remain seated as I don’t have an opening scripture per say, but here in a little bit I will be comparing two instances in the Bible.
+There is this controversy, or dilemma if that’s what you want to call it, between James and Paul’s teachings about works. We’ll get into the specifics here shortly but I want to lay the groundwork by bringing it to everyone’s attention that the Word of God does not contradict itself.
+We believe that the Word of God is exactly that– it’s God’s Word to His people. It is the living, breathing instruction of God, whereby He communicates with us. Paul writes in 2 Timothy 3:16 that,
+[2Ti 3:16 NKJV] – 16 All Scripture [is] given by inspiration of God…
+While man wrote the Scriptures, it was God who inspired them to do so, who guided their hands as they wrote, who moved upon their minds and told them what to say. It is God who preserved His Word so that 2,000 years later we could read the New Testament, and even farther off from when the Old, we can read it too. We can read about Abraham, Issac, Jacob, Joseph, Moses, Joshua– about the Judges of Israel like Deborah or Samson– about Ruth and Esther, and the list goes on. We can read about all these accounts and trust that they were real and accurate.
+This isn’t the core of my message, but I felt led to discuss this before moving any further. I give credit to Brother Art Hodges for the following statistics. If you don’t know, Bishop Hodges is the District Superintendent of Southern California. He presented a powerpoint at Illinois Family Camp last summer, and was kind enough to share it with everybody.
+The New Testament has more manuscripts, or written copies, than any other ancient writing. The following table comes from the mid-20th century, so the numbers vary a little, but the point I want to make still stands that compared to the preserved Word of God, no other manuscript even comes close.
+
+| Pliny the Younger (History) | 7 |
+| Plato (Tetralogies) | 7 |
+| Caesar (Gallic Wars) | 10 |
+| Tacitus (Annals) | 20 |
+| Aristotle | 49 |
+| Demosthenes | 193 |
+| Sophocles | 200 |
+| Homer (Iliad) | 643 |
+| New Testament | 24,633 |
+Pliny the Younger (7): A Roman governor's personal letters (including eyewitness accounts of Pompeii and early Christians).
+Plato (Tetralogies — 7): Philosophical dialogues featuring Socrates, arranged in groups of four.
+Caesar (The Gallic Wars — 10): Julius Caesar's firsthand war journal from his conquest of France.
+Tacitus (Annals — 20): A Roman history book covering the early Roman Empire.
+Aristotle (49): Philosophical treatises on logic, science, and ethics by Alexander the Great's tutor.
+Demosthenes (193): Political speeches by Athens' most famous public speaker.
+Sophocles (200): Ancient Greek tragic plays (most famously Oedipus Rex).
+Homer’s Iliad — 643): An ancient Greek epic poem about the Trojan War.
+New Testament (24,633): The 27 foundational Christian writings documenting the life of Jesus and the early church.
+You cannot tell me that God does not preserve His Word!
+Reading the rest of that verse from 2 Timothy,
+[2Ti 3:16 NKJV] – 16 All Scripture [is]... profitable for doctrine, for reproof, for correction, for instruction in righteousness,
+It’s through the Word of God that we are able to examine ourselves. I have had several men in my life who have told me that the Word of God is like a mirror. When we first wake up in the morning, it is a mirror that allows us to see ourselves and refine some things. I don’t know about you, but to get my hair looking like this, it’s a process. I wake up in the morning with a mohawk and jumpscare myself when I walk into the bathroom. The Word of God is similar in the sense that we are able to see what it is we need to improve in our lives: the attitudes we should be carrying and the character we should be displaying.
+The Word of God has power– because if it didn’t, we would not all be gathered here this morning in an upper room. We gather here because of a former upper room, where God poured His Spirit out on His people. During that time, the New Testament had not yet been written, however believers had the Old Testament and the promise found in Joel 2:28-29,
+[Joe 2:28-29 NKJV] – 28 "And it shall come to pass afterward That I will pour out My Spirit on all flesh; Your sons and your daughters shall prophesy, Your old men shall dream dreams, Your young men shall see visions. {sound familiar to anybody?} 29 And also on [My] menservants and on [My] maidservants I will pour out My Spirit in those days.
+	Not only did believers have this piece of Scripture, but they had the promise from Jesus Christ Himself found in Acts 1,
+[Act 1:4-5, 8 NKJV] – 4 And being assembled together with [them], He {He being Jesus}commanded them not to depart from Jerusalem, but to wait for the Promise of the Father, "which," [He said], "you have heard from Me; 5 "for John truly baptized with water, but you shall be baptized with the Holy Spirit not many days from now." ... 8 "But you shall receive power when the Holy Spirit has come upon you; and you shall be witnesses to Me in Jerusalem, and in all Judea and Samaria, and to the end of the earth."
+	I don’t know about you, but if I was in this situation, I would be excited about this promise. Matter of fact, each one of us can be excited and should be excited because we will later read the words of Peter who said in Acts 2:39,
+[Act 2:39 NKJV] – 39 "For the promise is to you and to your children, and to all who are afar off, as many as the Lord our God will call."
+	We’ll touch on this again later but I’m gonna spoil it a little bit that this promise is just as much for us as it was for them. You’re going to hear people tell you that God doesn’t operate like that anymore, that the spiritual gifts have ceased, and that speaking in tongues isn’t necessary today. So hear me when I say that none of that is true. Hebrews 13:8 reads,
+[Heb 13:8 NKJV] – 8 Jesus Christ [is] the same yesterday, today, and forever.
+	God does not change, He is Alpha and Omega, both the beginning and the end!
+The believers had an Old Testament prophet and Christ promising them the Holy Spirit that was to come, now the only left to do was for them to act (hence the name of this book: Acts), and so they did. Acts 2:1-4 reads,
+[Act 2:1-4 NKJV] – 1 When the Day of Pentecost had fully come, they were all with one accord in one place. 2 And suddenly there came a sound from heaven, as of a rushing mighty wind, and it filled the whole house where they were sitting. 3 Then there appeared to them divided tongues, as of fire, and [one] sat upon each of them. 4 And they were all filled with the Holy Spirit and began to speak with other tongues, as the Spirit gave them utterance.
+	I bring up this work of God because that is going to be the heart of this discussion– the works of God versus the works of man. What happened on the day of Pentecost was a work of God– it was a miracle that no man could bring to fruition– and it is one that God still performs today. To further talk about works, let’s move into our text from James…
+The Controversy
+[Jas 2:14, 17 NKJV] – 14 What [does it] profit, my brethren, if someone says he has faith but does not have works? Can faith save him? ... 17 Thus also faith by itself, if it does not have works, is dead.
+This is the famous piece of Scripture where we hear the phrase uttered, “faith without works is dead.” James is combating a common belief circulating around his time, and it one that still exists today. I am not saying what I am about to say to offend anyone, but rather because, as I already mentioned, I love all of you and to leave you in the dark would not be love. No one is saved merely because of their “belief.” It is not enough to say that we “believe” in Christ Jesus– there must be more. Allow me to say from the start that belief is different from faith. I believe in Elon Musk or Mark Zuckerberg. Kansas City Chief fans believe in Patrick Mahomes. Ladies, I’m sure you believe in Lauren Daigle or Caitlin Clark (apologies if I am out of touch with your role models). But us believing in these people is merely acknowledging they exist, it doesn’t indicate that we have a relationship with them.
+A lot of the time, that’s the way we view Christ, we believe He existed, and we may even believe that He is still prevalent today and that we can talk with Him in prayer, but our relationship might stop just short of that. What I am trying to say is that belief is not faith. Believing in God doesn’t make us Christians– it doesn’t make us Apostolic or Pentecostal, but faith, which is bundled with obedience, does.
+We cannot allow our relationship with God to be a vicarious one, meaning we cannot allow our walk with God to be lived entirely through someone else– a parent or grandparent, or when it comes to all of you, every one of us as youth leaders– we all must have our own walk with God that we nourish outside of the typical Sunday/Wednesday schedule. How do we do that? Well, first off, we have to actually be walking ourselves. Belief is passive, but faith is active.
+Let me rewind a little bit– what is faith? Hebrews 11:1 says,
+[Heb 11:1 NKJV] – 1 Now faith is the substance of things hoped for, the evidence of things not seen.
+	It feels relevant to also quote what Paul says in 2 Corinthians 5:7,
+[2Co 5:7 NKJV] – 7 For we walk by faith, not by sight.
+	As you can see, faith differs greatly from simply saying, “I believe.” Belief stops short of what faith really is because to have faith is to follow after God despite the uncertainty. If there were certainty, it wouldn’t require a whole lot of faith because we would already know the outcome.
+	Abraham, “the patriarch of the faith,” was given that title because of his demonstration of faith. Abraham left his comfortable life in the land of Ur of the Chaldeans. Abraham came from a people that served a pantheon, and formed a covenant with the God of Israel who was One by nature. That took faith. I couldn’t word any better than Hebrews 11 when it states in verses 8-13,
+[Heb 11:8-13 NKJV] – 8 By faith Abraham obeyed when he was called to go out to the place which he would receive as an inheritance. And he went out, not knowing where he was going. 9 By faith he dwelt in the land of promise as [in] a foreign country, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise; 10 for he waited for the city which has foundations, whose builder and maker [is] God. 11 By faith Sarah herself also received strength to conceive seed, and she bore a child when she was past the age, because she judged Him faithful who had promised. 12 Therefore from one man, and him as good as dead, were born [as many] as the stars of the sky in multitude--innumerable as the sand which is by the seashore. 13 These all died in faith, not having received the promises, but having seen them afar off were assured of them, embraced [them] and confessed that they were strangers and pilgrims on the earth.
+	There we go seeing that promise again– that’s what a covenant is, it is a promise between two parties which then creates a relationship between said parties. An employee and their employer have an agreement in place– one does this and the other will do that, and a relationship is formed.
+	Now we will read about Paul’s discussion about works in Ephesians 2:8-9,
+[Eph 2:8-9 NKJV] – 8 For by grace you have been saved through faith, and that not of yourselves; [it is] the gift of God, 9 not of works, lest anyone should boast.
+	This is why I laid out the introduction the way that I did– I wanted to make sure we all understood that God’s Word is without contradiction or error. It is often called in the scholarly world “inerrant,” or a word holding even more weight to it, “infallible,” meaning without error or mistake.
+	So let us examine what both James and Paul are saying here. James is explaining works to be the result of genuine faith, the actions we take when we carry out our faith in Christ Jesus. Paul, on the other hand, is using works in a negative manner to describe activity done, not as a result of genuine faith, but as a means of earning salvation. Notice that no one earns salvation, for this verse even says, “it is the gift of God.”
+	I think a lot of what is being said comes down to the difference between a work of God and a work of man. For instance, we already talked about the outpouring of God’s Spirit, which was the work of God and a result of man’s faith in God. This differs greatly from the works of the Pharisees which they did out of self-righteousness, not out of relationship with God but out of legalism regarding the Mosaic law. In Matthew 23:23, Jesus himself says that the Pharisees tithed on even the smallest of their possessions, but ignored the more important matters, one of them being faith.
+[Mat 23:23 NKJV] – 23 "Woe to you, scribes and Pharisees, hypocrites! For you pay tithe of mint and anise and cummin, and have neglected the weightier [matters] of the law: justice and mercy and faith. These you ought to have done, without leaving the others undone.
+	This is why it is important that when it comes to spiritual disciplines– Bible reading, prayer, fasting, and the giving of our tithes and offering unto the Kingdom of God– that we don’t do those things out of obligation, but instead out of relationship. I encourage you, if when you read your Bible, you approach it with the mindset of “I have to read my Bible,” you would instead approach it next time with, “I get to read my Bible today,” or “I get to grow closer with God today.” That small change in attitude will go a long way in our walk with God.
+	Before we wrap this evening, I want to end by talking about this passage from Acts 16. It is here that we read about Paul and Silas being thrown into prison. These men had every reason to give into doubt. They were preaching Jesus and as a result were imprisoned. It would’ve been easy for them to mistakenly think that God had forsaken them, but the LORD had a plan in place, a work that He wanted to do in their jailer’s life.
+After an earthquake shakes the foundation of the prison and opens up every door, the jailer awakes, seeing what had happened. The Roman jailer grows fearful. We learn from Acts 12:19, after Peter escapes his bondage, that when a guard allows a prisoner to escape, they are to serve the same death sentence of that prisoner. Out of fear, the jailer was about to take his life when Paul cried out, “Do yourself no harm, for we are all here.” To the jailer’s surprise (and quite frankly to us as readers), we see that no prisoners fled. All of these miracles– the earthquake, the releasing of prisoners, and the fact that no one tried to escape, not even the other prisoners besides Paul and Silas– all of this combined prompted the jailer to ask one question, “what must I do to be saved?” Paul’s response: “Believe on the Lord Jesus Christ, and you will be saved, you and your household.”
+A few things need to be clarified, the belief Paul is referring to is not the negative belief we mentioned earlier. As we go on, you will see that Paul is prompting this man to have faith. Secondly, Paul is not saying that this man’s family will be saved because of his faith, but instead that his faith will be a testament and a light unto those without faith.
+If you’re a first generation Apostolic, if you’re family isn’t living for God or living in the entirety of Truth– remain faithful, continue to be the salt and the light in their life and soon enough they will be that to others.
+After Paul tells the jailer to have faith, not just him, but his household too, are baptized. This man and his family were born again– both by water and, as implied when it says they rejoiced, by Spirit.
+[Act 16:25-34 NKJV] – 25 But at midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them. 26 Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened and everyone's chains were loosed. 27 And the keeper of the prison, awaking from sleep and seeing the prison doors open, supposing the prisoners had fled, drew his sword and was about to kill himself. 28 But Paul called with a loud voice, saying, "Do yourself no harm, for we are all here." 29 Then he called for a light, ran in, and fell down trembling before Paul and Silas. 30 And he brought them out and said, "Sirs, what must I do to be saved?" 31 So they said, "Believe on the Lord Jesus Christ, and you will be saved, you and your household." 32 Then they spoke the word of the Lord to him and to all who were in his house. 33 And he took them the same hour of the night and washed [their] stripes. And immediately he and all his [family] were baptized. 34 Now when he had brought them into his house, he set food before them; and he rejoiced, having believed in God with all his household.
+[Act 12:19 NKJV] – 19 But when Herod had searched for him and not found him, he examined the guards and commanded that [they] should be put to death. And he went down from Judea to Caesarea, and stayed [there].
+This brings us to the end of my message this morning. So here is what I want us to do, let’s ask God to give us faith– to pursue that which is beyond simply believing. Let’s ask God to help us be in an active pursuit of a relationship with Him, not just for our sakes, but for the world around us too. For all of God’s creation, let us turn our hearts towards Him and be faithful. Can we make that a prayer this morning?
+References
+2 Timothy 3:16
+Joel 2:28-29
+Acts 1:4-5, 8
+Acts 2:39
+Hebrews 13:8
+Acts 2:1-4
+James 2:14, 17
+Hebrews 11:1
+2 Corinthians 5:7
+Heb 11:8-13
+Eph 2:8-9
+Mat 23:23
+Act 16:25-34
+Act 12:19
+Resources
+Bishop Art Hodges’ Powerpoint, “THE INCOMPARABLE BOOK OF GOD”: https://docs.google.com/presentation/d/1H-CPEQcm2sbLAr9US7s1BcJEPSW82vic/edit?usp=sharing&ouid=117005180828047601805&rtpof=true&sd=true
+
+
+---
+
+## He Goes Before Us
 **Source:** Google Doc | **Date:** 12/16/26
 
 ---
 
-Title
+He Goes Before Us
 @ Wednesday Night Service (12/16/26)~ X Minutes
 
 | Purpose | Method |
-|  |
+| Equipping | Topical |
 | Sticky Statement |
 |  |
 
 Intro…
+[Psa 23:1-3 KJV] – 1 [[A Psalm of David.]] The LORD [is] my shepherd; I shall not want. 2 He maketh me to lie down in green pastures: he leadeth me beside the still waters. 3 He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.
+	Let us pray…
+	Before you are seated, I have a favor to ask of all of you. This message tonight that the LORD has laid on my heart, it consists of a lot of metaphor, of a lot of imagery. With that being said, I give you all permission to act like children– only in regards to your imagination of course. Reach back and find that child-like wonder as we explore the Scriptures this evening.
+*** You may all be seated. ***
+The weekend before Thanksgiving, Mayci and I visited my sister and brother-in-law in Chattanooga, Tennessee. I had a great time, I enjoyed the food and the time of fellowship spent with them.
+	One of the things that stuck with me from that trip was a prayer that my brother-in-law was telling us that he had been praying. It’s a simple prayer, and quite frankly this is a simple message, but it’s one that so often we have to remind ourselves about lest we forget. His prayer was that God would go before him in everything that he did. Like I said, it’s simple, yet so powerful. You see, we all wear many hats in our lives; we have many roles to fulfill. Me, I am a student and employee, I am a son, brother, uncle– I’m a fiancee (that one is a little new and difficult to wrap my mind around {for some reason she said yes})– but above all, I am a Christian, which facets into each and every one of my other roles.
+	You see, if I want to excel at each of the roles I have, I need God. I heard it said on the radio that if you want to love your spouse the way they deserve to be loved, you need God– and that could be said for any relationship. If I want to honor my parents the way the Bible instructs us, I need God– and that’s not a diss on them, that’s me acknowledging my flesh and that loving people isn’t always easy.
+	What I love about the verse we opened with is that God, as our shepherd, as Jehovah-raah (meaning “the LORD is my shepherd”), He leads us. This language is scattered throughout all of the word of God.
+	For starters, in 1 Corinthians 11:1, where Paul says,
+[1Co 11:1 KJV] – 1 Be ye followers of me, even as I also [am] of Christ.
+	Paul was a shepherd, not in the literal sense like David was a shepherd, but in the metaphorical sense that both David and Paul were leaders of the faith. David was a king anointed by God to lead his people in righteous living, demonstrating what it meant to be a servant of God. Paul too was anointed, but he was to be an Apostle. Paul was to be a preacher and church planter. Both men were spiritual shepherds, but they were not the Shepherd.
+I love that Paul had the humility to say, “Follow me as I follow Christ.” Maybe I’m reading too much into this, but I like to think that in Paul’s mind, he thought that, heaven forbid, if he were ever to depart from the strait and narrow path, that he didn’t want anyone to follow. While we’re on that subject, let’s read about the strait and narrow from Matthew 7:13-14,
+[Mat 7:13-14 KJV] – 13 Enter ye in at the strait gate: for wide [is] the gate, and broad [is] the way, that leadeth to destruction, and many there be which go in thereat: 14 Because strait [is] the gate, and narrow [is] the way, which leadeth unto life, and few there be that find it.
+Go ahead and keep verse 14 up there for a second. I love this verse, it is one of my favorite verses in Scripture. Notice the spelling for the word strait… I love the King James Version but I understand that some of the language is archaic. For example, the word strait here. This passage does not say that “linear is the way,” or that “unbending is the way.” That is a misconception that we often have. Strait in this context means narrow, tight, and difficult to navigate. Essentially, strait and narrow are synonyms just like wide and broad are synonyms. I have seen songs called strait and narrow where strait is spelt wrong. Maybe to you, that doesn’t matter, but to me it does, because if we’re not careful, we think that the path God would have us to be on is straight forward (no pun intended), or that is easy to tread. But this just isn’t the case.
+Because of the repetition in this verse, there is an emphasis that a life full of excess and frivolousness will lead to one’s own destruction, but a life of sacrifice and frugalness ironically will lead to life. We must “die daily” and “decrease” in order to live a life worth living. We see and hear about this a lot when it comes to our finances, but this should speak to all aspects of our life such as how we spend our time or how much comfort we allow ourselves to have.
+To walk the way that leadeth to life, we need a guide. Just like on a jungle safari, we need somebody to help us make it through. Just like an open plain, we need our Shepherd (with a capital S) to lead us to calm waters that we can drink from. How does God lead us? By His Word. Psalm 119:105 says,
+[Psa 119:105 KJV] – 105 Thy word [is] a lamp unto my feet, and a light unto my path.
+	The reason I’m so passionate about the path of life not being linear, is because if it was, our need for faith in God would lessen. I need God and I need His Word because there are turns that life has to take for my benefit– notice I did not say for my pleasure, but for my benefit. We must experience both the hills and valleys to be the people God is asking and calling us to be. Can I be frank this evening, I believe we would all agree that this is not a comfortable season to go through. This “time of transition” as it has been called, it’s quite awful– I won’t beat around the bush when it comes to that.
+However, with that being said, I know that the whale was good for Jonah; I’m sure it was a season he never wanted to go through, but it was one he needed nonetheless because when he came out on dryland, he was ready to do what God was calling Him to. I’m sure those three Hebrew boys– Hananiah, Mishael, and Azariah– would have preferred to avoid the fiery furnace entirely, just like Daniel could have gone on without ever being in a lions’ den, but God wanted to refine them. Beyond that, God had to show a pagan king and nation that nobody could go up against the One, True God of Israel. No matter the persecution, the trial, or tribulation that God’s people go through, He has never abandoned them, and He is never going to abandon us.
+If I can piece together some Scriptures from the Apostle John’s Gospel, Jesus says,
+[Jhn 8:12 KJV] – 12 Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.
+	If you think that’s cool, you’ll love this next part, John 1:1, 14 read,
+[Jhn 1:1, 14 KJV] – 1 In the beginning was the Word, and the Word was with God, and the Word was God. ... 14 And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+	How does the Bible give us light? That’s easy, because God’s Word is living and breathing.
+Psalm 37:23 says,
+[Psa 37:23 KJV] – 23 The steps of a [good] man are ordered by the LORD: and he delighteth in his way.
+When I was putting this part of my message together, the LORD put this on my heart– this image. Picture this, if you can, you’re walking on the strait and narrow path, and just in front of you is Christ Jesus.
+What does that look like? It looks like this: you’re walking and all of sudden you feel the LORD say, “Nope. Not there.” And if you’re anything like me, you can get prideful at a time like that, you can say, “What does God know about me?” Or even, “What does He know about living this life.” If that’s been you lately, listen to the Words of the Psalmist in 139:13, in the ESV where it says,
+[Psa 139:13 ESV] – 13 For you formed my inward parts; you knitted me together in my mother's womb.
+	The LORD is both the Potter and the Seamster, He is Jehovah-hoseenu, “the LORD our maker.”
+[Heb 4:14-15 KJV] – 14 Seeing then that we have a great high priest, that is passed into the heavens, Jesus the Son of God, let us hold fast [our] profession. 15 For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as [we are, yet] without sin.
+	…
+I used to be a runner. I would like to pick up again sometime but then again, I don’t. We’ll call it self love. As a runner, I learned a lot about pacing myself. As a Christian, I’ve learned that pacing myself with God is very difficult. There’s seasons where God is going slower than I prefer, and then there’s seasons where I can’t catch my breath because He is moving too fast for me– or so I think.
+Let’s start with the former: us wanting to get ahead.
+…
+We want to get ahead so much, we find ourselves trying to get ahead of God.
+Luke 10:38-42 (Mary & Martha)
+…
+Now the latter, struggling to keep up with pace that God has set for us.
+…
+Matthew 25 (The Ten Virgins)
+…
+Our lives are meant to exhibit the overflow of our walk with Christ.
+How many know that even the tiniest bit of Jesus will change somebody’s life? So what would happen if we let God fill us up? What would happen if we metaphorically stopped turning that spiritual faucet off as soon as we felt like we’d gotten enough Jesus for the week? What if we tarried at the altar a little longer after we’ve had our fill, how would our lives be changed?
+Let’s close this service out in prayer. We all need to realign our pace– myself included– with God. Some of us are trying to get ahead of the Waymaker, missing the detours He had planned for us. Others have slowed our pace when God has instructed us to be sober and vigilant.
+
+References
+Psalm 23:1-3
+Matthew 7:13-14
+Psalm 119:105
+John 8:12
+John 1:1, 14
+Psalm 37:23
+Psalm 139:13 ESV
 
 
 ---
@@ -2371,6 +2531,9 @@ Intro…
 
 Drafts
 Quotes and Illustrations
+Egypt’s Apis vs. the Israelites’ Golden Calf
+
+
 The Garden of Eden
 God’s plan of salvation was not an after thought. Adam and Eve’s disobedience was not a sign that God lacked control of the situation, rather their disobedience points forward to Jesus’ obedience on the Cross. (See Hebrews…)
 Babylon
@@ -2787,6 +2950,24 @@ When we disregard God's instructions for a comfortable and "ideal" life, we disr
 'Strive to enter in at the strait gate: for many, I say unto you, will seek to enter in, and shall not be able.' Luke 13:24
 Although many wish to, few will enter into Heaven's gate, which is why it is so crucial that we seek a life with God right now.
 Before we leave tonight, I want us all, myself included, to ask ourselves this question: "Why risk a life of eternity for a chance at comfort?"
+
+
+---
+
+## Heaven’s Mailmen
+**Source:** Google Doc
+
+---
+
+Heaven’s Mailmen
+@ Event (##/##/##)~ X Minutes
+
+| Purpose | Method |
+| Evangelical |
+| Sticky Statement |
+|  |
+
+Intro…
 
 
 ---

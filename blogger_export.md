@@ -5,15 +5,15 @@
 
 ---
 
-Who remembers last week's discussion? ... Yes, we talked about Paul and his conversion on the "Demascus Road" after listening to Josiah Queen's latest album by the same name.
+Who remembers our last discussion? ... Yes, we talked about Paul and his conversion on the "Demascus Road" after listening to Josiah Queen's latest album by the same name.
 
 Today, I want to talk about water...
 
 Reign it in a little guys– don't get too excited.
 
-I'm just kidding– I know how it sounds. I'm sure you're all already quite familiar with the compound of H2O, but hopefully after taking a look at a few Biblical accounts, you can see what water means to us as believers– specifically how these accounts relate to baptism.
+I'm just kidding– I know how it sounds. Water can’t be all that fascinating to talk about. Besides, I'm sure you're all quite familiar with the compound of H2O already, but hopefully after taking a look at a few Biblical accounts, you can see what water means to us as believers– specifically how these accounts relate to baptism.
 
-Before we do that, to make the way for next week's lesson where we will talk about being born of the Spirit, let us read John 3,
+Before we do that, to make the way for both this discussion and our next one, let us read John 3,
 
 [Jhn 3:1-3, 5 KJV] – 1 There was a man of the Pharisees, named Nicodemus, a ruler of the Jews: 2 The same came to Jesus by night, and said unto him, **Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him.** 3 Jesus answered and said unto him, **Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.** ... 5 Jesus answered, **Verily, verily, I say unto thee, Except a man be born of water and [of] the Spirit, he cannot enter into the kingdom of God.**
 
@@ -31,7 +31,7 @@ We can read about Noah's life in Genesis 6-9. In Genesis 6:5-7, we read,
 
 [Gen 6:5-7 KJV] – 5 And GOD saw that the wickedness of man [was] great in the earth, and [that] every imagination of the thoughts of his heart [was] only evil continually. 6 And it repented the LORD that he had made man on the earth, and it grieved him at his heart. 7 And the LORD said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.
 
-The world, mankind, had become so wicked that the LORD begun to regret ever creating man. That's really bad– as bad as the world is right now, I can't imagine it being quite as drastic as in the days of Noah.
+The world, mankind, had become so wicked that the LORD felt the need to wipe everyone out via judgement. That's really bad– as bad as the world is right now, I can't imagine it being quite as drastic as in the days of Noah.
 
 The next verse tells us,
 
@@ -39,9 +39,15 @@ The next verse tells us,
 
 [Gen 6:8 KJV] – 8 But Noah found grace in the eyes of the LORD.
 
-One man's character and one man's lifestyle changed the course of life as we know it. When God would much prefer to wipe out mankind, because of Noah, He takes a different course of action.
+One man's character and one man's lifestyle changed the course of life as we know it. When it had seemed like humanity was going to be wiped out, because of Noah and his faithfulness, there was a different course of action taking place.
 
-*** **Disclaimer** : I'm not saying Noah had any power over God and *that's* why the LORD changed His mind, nor am I saying that Noah changed the Will of God. I believe, that all along, God had this plan to preserve mankind but because of Noah and the qualities we've already discussed, God's plan was able to be set into motion. Remember that God is all knowing– omniscient– He knew Adam and Eve were going to sin from the very beginning when He created them, but He had a plan for salvation already set in place. Noah and all species, both mankind and beast alike, were in the same boat (pun intended)– God was not going to let His people go extinct, He had a plan of salvation for them.
+*** **Disclaimer** :
+
+I'm not saying Noah had any power over God and *that's* why the LORD changed His mind, nor am I saying that Noah changed the Will of God.
+
+If I can be frank tonight, we are in a theological field of landmines with some of the terminology used. If you guys know anything about anthropomorphism— it’s similar to personification, except that it’s on steroids. Saying a dog smiled would be personification, giving human characteristics to something not human. Anthropomorphism is like Bluey the cartoon character, beyond taking on human description, Bluey is displayed as if being human. When we use phrases like God repented or He grieved, we are trying to describe God based on our own human understanding, and we should be cautious not to take those phrases too literally.
+
+I believe, that all along, God had this plan to preserve mankind but because of Noah and the qualities we've already discussed, God's plan was able to be set into motion. Remember that God is all knowing– omniscient– He knew Adam and Eve were going to sin from the very beginning when He created them, but He had a plan for salvation already set in place. Noah and all species, both mankind and beast alike, were in the same boat (pun intended)– God was not going to let His people go extinct, He had a plan of salvation for them.
 
 That plan of salvation was a boat– a really big boat. The following information was taken from Ark Encounter's website:
 
@@ -57,7 +63,7 @@ When the flood subsides, Noah, his wife, his three sons, and all of their wives 
 
 [1Pe 3:20-21 KJV] – 20 Which sometime were disobedient, when once the longsuffering of God waited **in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water. 21 The like figure whereunto [even] baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:**
 
-I had trouble wrapping my mind around this– how could the water have saved the eight people? Was it not the boat? The way I reconile this in my mind is that it was the water that kept the boat afloat, thereby saving Noah and his family. Peter tells us the same is true of baptism. When we are washed clean through baptism, just as the world was washed clean, we become *tabula rasa* , that is to say, a "blank slate." We are able to start life anew thanks to the power of Christ and because He conquered death, hell, and the grave so that sin would no longer keep us in bonds.
+I had trouble wrapping my mind around this– how could the water have saved the eight people? Was it not the boat that saved them? The way I reconile this in *my* mind is that it was the water that kept the boat afloat, thereby saving Noah and his family. Peter tells us the same is true of baptism. When we are washed clean through baptism, just as the world was washed clean, we become *tabula rasa* , that is to say, a "blank slate." We are able to start life anew thanks to the power of Christ and His conquering of death, hell, and from keeping us in bonds.
 
 The Red Sea Crossing (Exodus 14 & 1 Corinthians 10:1-2)
 
@@ -71,7 +77,9 @@ I will now turn our attention to 1 Corinthians 10:1-2 which says,
 
 [1Co 10:1-2 KJV] – 1 Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea; 2 And were all baptized unto Moses in the cloud and in the sea;
 
-The water seperated the Egyptians (which was a type for the world) from the Israelites (who were God's chosen people). When we are baptized, we see a seperation take place. The old things are passed away– our old selves are buried when we make the decision to be buried with Christ. We've talked about the metaphor of guardrails, or electric fences, being put in place to ensure we continue walking on the strait and narrow path that God intended for us. The Bible tells us there will be few who find the strait and narrow path, so once we're on it, stick to it and walk in the steps that have been ordered by God. This path seperates us from that which aligns with the world's ideologies. When we stick close to God, we find ourselves living the life that He demonstrated as Christ Jesus.
+The water seperated the Egyptians (which were a type for the world) from the Israelites (who were God's chosen people). When we are baptized, we see a seperation take place. The old things are passed away– our old selves are buried when we make the decision to be buried with Christ. We've talked about the metaphor of guardrails, or electric fences, being put in place to ensure we continue walking on the strait and narrow path that God intended for us. The Bible tells us there will be few who find said strait and narrow path, so once we're on it, stick to it and walk in the steps that have been ordered by God. This path seperates us from that which aligns with the world's ideologies. When we stick close to God, we find ourselves living the life that He demonstrated as Christ Jesus.
+
+I do want to mention that Joshua also led the Israelites across a body of water, which was the Jordan River. It is that river which we see the prophets Elijah and Elisha cross over.
 
 Naaman's Washing (2 Kings 5:10-14)
 

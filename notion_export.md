@@ -1,6 +1,6 @@
 # Notion Export
 
-## Untitled Entry
+## He Goes Before Us
 **Source:** Notion | **Date:** 2026-12-16
 
 ---
@@ -81,7 +81,7 @@
 ---
 
 ## Born Again – Spirit
-**Source:** Notion | **Date:** 2026-12-10
+**Source:** Notion | **Date:** 2027-01-07
 
 ---
 
@@ -91,7 +91,7 @@
 ---
 
 ## Born Again – Water
-**Source:** Notion | **Date:** 2026-12-03
+**Source:** Notion | **Date:** 2026-12-10
 
 ---
 
